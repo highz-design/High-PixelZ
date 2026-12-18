@@ -1,0 +1,15 @@
+{
+  "name": "High Pixel",
+  "short_name": "HighPixel",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "landscape",
+  "background_color": "#2b190c",
+  "theme_color": "#2b190c",
+  "icons": [
+    {"src": "icons/192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}
